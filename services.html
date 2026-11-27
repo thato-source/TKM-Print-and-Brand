@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Catalog | TKM Print &amp; Brand</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Shared Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/logo.png" alt="TKM Print & Brand Logo" />
+        <span>TKM Print &amp; Brand</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services &amp; Catalog</a>
+        <a href="process.html">About &amp; Process</a>
+        <a href="contact.html" class="btn-nav">Request a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Full Print &amp; Branding Catalog</h1>
+        <p>Browse our products below and click <strong>+ Add to Quote</strong> on the items you need to generate a fast WhatsApp quote request.</p>
+      </div>
+    </section>
+
+    <!-- Filter & Search Controls -->
+    <section class="catalog-controls">
+      <div class="container controls-bar">
+        <input type="search" id="catalogSearch" placeholder="Search products (e.g., T-shirts, business cards, banners)..." aria-label="Search catalog" />
+        <div class="filter-tabs" role="tablist">
+          <button class="filter-btn active" data-filter="all">All Services</button>
+          <button class="filter-btn" data-filter="promotional">Promotional</button>
+          <button class="filter-btn" data-filter="stationery">Stationery</button>
+          <button class="filter-btn" data-filter="marketing">Social &amp; Marketing</button>
+          <button class="filter-btn" data-filter="events">Events &amp; Graduations</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Layout + Sticky Quote Tray -->
+    <section class="section">
+      <div class="container catalog-layout">
+        <div class="catalog-sections">
+
+          <!-- Category 1: Promotional Products -->
+          <div id="promotional" class="category-block" data-category="promotional">
+            <h2>1. Promotional Products</h2>
+            <div class="card-grid three-col">
+              <article class="card product-card" data-name="Custom Printed T-Shirts">
+                <h3>Custom Printed T-Shirts</h3>
+                <p>Full-color DTF, vinyl, or screen printing for staff uniforms, events, and promo wear.</p>
+                <button class="btn-add-quote" data-item="Custom Printed T-Shirts">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Embroidered Golf Shirts & Workwear">
+                <h3>Golf Shirts &amp; Workwear</h3>
+                <p>Durable embroidered or heat-pressed corporate golf shirts, hoodies, and reflector vests.</p>
+                <button class="btn-add-quote" data-item="Golf Shirts & Workwear">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Branded Caps & Bucket Hats">
+                <h3>Caps &amp; Bucket Hats</h3>
+                <p>Custom logo embroidery or print on 5-panel caps, truckers, and bucket hats.</p>
+                <button class="btn-add-quote" data-item="Caps & Bucket Hats">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Custom Ceramic & Travel Mugs">
+                <h3>Custom Printed Mugs</h3>
+                <p>Sublimation ceramic mugs and branded travel flasks for corporate gifting.</p>
+                <button class="btn-add-quote" data-item="Custom Printed Mugs">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Branded Pens & Notebooks">
+                <h3>Branded Pens &amp; Notebooks</h3>
+                <p>Executive gift sets, A5 branded notebooks, and bulk promotional pens.</p>
+                <button class="btn-add-quote" data-item="Branded Pens & Notebooks">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Custom Lanyards & ID Holders">
+                <h3>Lanyards &amp; ID Holders</h3>
+                <p>Full-color printed neck lanyards with safety breakaways and PVC card pouches.</p>
+                <button class="btn-add-quote" data-item="Lanyards & ID Holders">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Branded Keyrings & Coasters">
+                <h3>Keyrings &amp; Coasters</h3>
+                <p>Acrylic, metal, or MDF custom-shaped keyrings and branded drink coasters.</p>
+                <button class="btn-add-quote" data-item="Keyrings & Coasters">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Tote Bags & Drawstring Bags">
+                <h3>Tote &amp; Drawstring Bags</h3>
+                <p>Reusable cotton canvas shoppers and non-woven conference bags with your logo.</p>
+                <button class="btn-add-quote" data-item="Tote & Drawstring Bags">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Water Bottles & Tumblers">
+                <h3>Branded Water Bottles</h3>
+                <p>Sports bottles and stainless steel tumblers customized for gyms, schools, and teams.</p>
+                <button class="btn-add-quote" data-item="Branded Water Bottles">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Mousepads & Desk Mats">
+                <h3>Custom Mousepads</h3>
+                <p>High-definition cloth-top rubber mousepads for office desks and promotional giveaways.</p>
+                <button class="btn-add-quote" data-item="Custom Mousepads">+ Add to Quote</button>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 2: Corporate Stationery -->
+          <div id="stationery" class="category-block" data-category="stationery">
+            <h2>2. Corporate Stationery</h2>
+            <div class="card-grid three-col">
+              <article class="card product-card" data-name="Business Cards (Matte / Gloss)">
+                <h3>Business Cards</h3>
+                <p>350gsm single or double-sided cards with optional matte, gloss, or velvet lamination.</p>
+                <button class="btn-add-quote" data-item="Business Cards">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Company Letterheads">
+                <h3>Company Letterheads</h3>
+                <p>Crisp A4 full-color corporate letterheads printed on 100gsm–120gsm bond paper.</p>
+                <button class="btn-add-quote" data-item="Company Letterheads">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="NCR Invoice & Receipt Books">
+                <h3>NCR Invoice &amp; Receipt Books</h3>
+                <p>Duplicate or triplicate numbered carbonless books perforated and bound for field or counter use.</p>
+                <button class="btn-add-quote" data-item="NCR Invoice & Receipt Books">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Presentation Folders">
+                <h3>Presentation Folders</h3>
+                <p>Die-cut A4 pocket folders with business card slits for client proposals and tenders.</p>
+                <button class="btn-add-quote" data-item="Presentation Folders">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Custom Branded Envelopes">
+                <h3>Branded Envelopes</h3>
+                <p>DL, C5, and C4 window or non-window envelopes printed with your company return details.</p>
+                <button class="btn-add-quote" data-item="Branded Envelopes">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Self-Inking Company Stamps">
+                <h3>Self-Inking Stamps</h3>
+                <p>Custom Trodat/Colop company stamps with registration numbers, dates, and signatures.</p>
+                <button class="btn-add-quote" data-item="Self-Inking Stamps">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Product Labels & Vinyl Stickers">
+                <h3>Labels &amp; Vinyl Stickers</h3>
+                <p>Waterproof die-cut product labels, packaging seals, and warning decals in any size.</p>
+                <button class="btn-add-quote" data-item="Labels & Vinyl Stickers">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Company Profiles & Booklets">
+                <h3>Company Profiles &amp; Catalogs</h3>
+                <p>Saddle-stitched or perfect-bound multi-page corporate profiles and product catalogs.</p>
+                <button class="btn-add-quote" data-item="Company Profiles & Catalogs">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Desk & Wall Calendars">
+                <h3>Desk &amp; Wall Calendars</h3>
+                <p>Year-end branded tent calendars and multi-page wall planners for clients and staff.</p>
+                <button class="btn-add-quote" data-item="Desk & Wall Calendars">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Staff ID Cards & Access Badges">
+                <h3>Staff ID &amp; Access Cards</h3>
+                <p>Durable PVC photo ID cards printed edge-to-edge for offices, schools, and security teams.</p>
+                <button class="btn-add-quote" data-item="Staff ID & Access Cards">+ Add to Quote</button>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 3: Social-Media & Marketing -->
+          <div id="marketing" class="category-block" data-category="marketing">
+            <h2>3. Social-Media &amp; Marketing</h2>
+            <div class="card-grid three-col">
+              <article class="card product-card" data-name="Flyers & Leaflets (A6, A5, A4)">
+                <h3>Flyers &amp; Leaflets</h3>
+                <p>High-volume A6, A5, or A4 promotional flyers on 130gsm–170gsm gloss or matte stock.</p>
+                <button class="btn-add-quote" data-item="Flyers & Leaflets">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Tri-Fold & Bi-Fold Brochures">
+                <h3>Folded Brochures</h3>
+                <p>Creased A4-to-DL tri-fold and bi-fold brochures for menus, price lists, and service guides.</p>
+                <button class="btn-add-quote" data-item="Folded Brochures">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Posters (A3, A2, A1, A0)">
+                <h3>Large-Format Posters</h3>
+                <p>Vibrant indoor and outdoor promotional posters from A3 up to A0 wall sizes.</p>
+                <button class="btn-add-quote" data-item="Large-Format Posters">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Pull-Up / Roll-Up Banners">
+                <h3>Pull-Up Banners</h3>
+                <p>Standard 850mm x 2000mm retractable aluminum cassette banners with carry bag.</p>
+                <button class="btn-add-quote" data-item="Pull-Up Banners">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="PVC Outdoor Banners & Eyelets">
+                <h3>PVC Banners with Eyelets</h3>
+                <p>Weather-resistant heavy-duty PVC banners hemmed and eyeleted for fences and storefronts.</p>
+                <button class="btn-add-quote" data-item="PVC Banners with Eyelets">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Teardrop & Telescopic Flags">
+                <h3>Teardrop &amp; Sharkfin Flags</h3>
+                <p>Double-sided outdoor flying banners with poles and ground spikes or cross bases.</p>
+                <button class="btn-add-quote" data-item="Teardrop & Sharkfin Flags">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Branded Gazebos & Tablecloths">
+                <h3>Branded Gazebos &amp; Tablecloths</h3>
+                <p>Full-color printed pop-up gazebos and fitted stretch tablecloths for expos and activations.</p>
+                <button class="btn-add-quote" data-item="Branded Gazebos & Tablecloths">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Correx Boards & A-Frame Signs">
+                <h3>Correx &amp; A-Frame Pavement Signs</h3>
+                <p>Estate agent boards, directional arrow signs, and double-sided sidewalk A-frames.</p>
+                <button class="btn-add-quote" data-item="Correx & A-Frame Pavement Signs">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Vehicle Magnets & Contra-Vision">
+                <h3>Vehicle Magnets &amp; Window Vinyl</h3>
+                <p>Removable magnetic car door signs and one-way vision perforated window graphics.</p>
+                <button class="btn-add-quote" data-item="Vehicle Magnets & Window Vinyl">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Social Media Promo Graphics Pack">
+                <h3>Social Media Promo Graphics</h3>
+                <p>Custom-designed Instagram, Facebook, and WhatsApp status flyers formatted for mobile feeds.</p>
+                <button class="btn-add-quote" data-item="Social Media Promo Graphics">+ Add to Quote</button>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 4: Event & Graduation Printing -->
+          <div id="events" class="category-block" data-category="events">
+            <h2>4. Event &amp; Graduation Printing</h2>
+            <div class="card-grid three-col">
+              <article class="card product-card" data-name="Graduation Certificates">
+                <h3>Graduation Certificates</h3>
+                <p>Heavyweight textured or gold-foil accented certificates for schools, creches, and academies.</p>
+                <button class="btn-add-quote" data-item="Graduation Certificates">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Custom Printed Graduation Sashes">
+                <h3>Custom Graduation Sashes</h3>
+                <p>Satin graduation and pageant sashes printed with school crests, titles, and year dates.</p>
+                <button class="btn-add-quote" data-item="Custom Graduation Sashes">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Wedding & Event Invitations">
+                <h3>Wedding &amp; Event Invitations</h3>
+                <p>Custom printed invitation cards, RSVP cards, and matching envelopes for special occasions.</p>
+                <button class="btn-add-quote" data-item="Wedding & Event Invitations">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Funeral & Memorial Programs">
+                <h3>Funeral &amp; Memorial Programs</h3>
+                <p>Fast-turnaround folded order-of-service booklets, tribute posters, and memorial cards.</p>
+                <button class="btn-add-quote" data-item="Funeral & Memorial Programs">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Event Tickets & Numbered Stubs">
+                <h3>Numbered Event Tickets</h3>
+                <p>Perforated, sequentially numbered entry tickets and raffle booklets for concerts and fundraisers.</p>
+                <button class="btn-add-quote" data-item="Numbered Event Tickets">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Welcome Boards & Seating Charts">
+                <h3>Welcome Boards &amp; Seating Charts</h3>
+                <p>Large mounted foam-board or Perspex welcome signs and table seating plans for receptions.</p>
+                <button class="btn-add-quote" data-item="Welcome Boards & Seating Charts">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Table Menus & Place Cards">
+                <h3>Table Menus &amp; Place Cards</h3>
+                <p>Custom dinner menus, table numbers, and guest name cards for weddings and banquets.</p>
+                <button class="btn-add-quote" data-item="Table Menus & Place Cards">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Tyvek Wristbands & VIP Passes">
+                <h3>Event Wristbands &amp; VIP Passes</h3>
+                <p>Tamper-evident printed Tyvek wristbands and laminated backstage/VIP passes on lanyards.</p>
+                <button class="btn-add-quote" data-item="Event Wristbands & VIP Passes">+ Add to Quote</button>
+              </article>
+              <article class="card product-card" data-name="Step-and-Repeat Media Walls">
+                <h3>Step-and-Repeat Photo Backdrops</h3>
+                <p>3m x 2.25m seamless fabric or PVC logo media walls for red-carpet arrivals and photo booths.</p>
+                <button class="btn-add-quote" data-item="Step-and-Repeat Photo Backdrops">+ Add to Quote</button>
+              </article>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Quote Cart Sidebar -->
+        <aside class="quote-sidebar" aria-label="Your Quote List">
+          <div class="quote-box">
+            <h3>Your Quote List (<span id="quoteCount">0</span>)</h3>
+            <p class="quote-hint">Select items from the catalog to build a quick inquiry.</p>
+            <ul id="quoteList" class="quote-items"></ul>
+            <div class="quote-notes">
+              <label for="quoteNotes">Quantities / Sizes / Notes</label>
+              <textarea id="quoteNotes" rows="3" placeholder="e.g. 100 Business Cards, 20 T-Shirts (L/XL)..."></textarea>
+            </div>
+            <button id="sendWhatsappQuote" class="btn-whatsapp full-width" disabled>Send Quote on WhatsApp</button>
+            <button id="clearQuote" class="btn-text full-width">Clear List</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>TKM Print &amp; Brand</h3>
+        <p>Quality custom printing, corporate branding, and event stationery serving Midrand and surrounding Gauteng areas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services &amp; Catalog</a></li>
+          <li><a href="process.html">About &amp; 8-Step Process</a></li>
+          <li><a href="contact.html">Request a Quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Direct Contact</h4>
+        <ul>
+          <li>WhatsApp / Call: <a href="tel:+27847304448">084 730 4448</a></li>
+          <li>Alt Line 1: <a href="tel:+27682622268">068 262 2268</a></li>
+          <li>Alt Line 2: <a href="tel:+27815913125">081 591 3125</a></li>
+          <li>Location: Midrand, Gauteng</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 TKM Print &amp; Brand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
