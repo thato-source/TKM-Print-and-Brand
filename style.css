@@ -6,7 +6,7 @@
 
 /* 1. FONTS & VARIABLES */
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 
 :root {
     --black: #171717;
@@ -22,7 +22,7 @@
     --light-grey: #f4f4f4;
     --border: #e5e5e5;
 
-    --heading-font: 'Playfair Display', Georgia, serif;
+    --heading-font: 'Plus Jakarta Sans', Arial, sans-serif;
     --body-font: 'DM Sans', Arial, sans-serif;
 }
 

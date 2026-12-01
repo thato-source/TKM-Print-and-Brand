@@ -1,381 +1,198 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>TKM Print & Brand | Your Brand. Our Creativity.</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TKM Print &amp; Brand | Custom Printing &amp; Corporate Branding in Midrand</title>
+  <meta name="description" content="TKM Print & Brand provides fast, high-quality custom printing, corporate stationery, event signage, and promotional branding in Midrand, South Africa." />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="header">
-        <div class="container nav-container">
+  <!-- Shared Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/logo.png" alt="TKM Print & Brand Logo" />
+        <span>TKM Print &amp; Brand</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="site-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services &amp; Catalog</a>
+        <a href="about.html">About</a>
+        <a href="process.html">Our Process</a>
+        <a href="contact.html" class="btn-nav">Request a Quote</a>
+      </nav>
+    </div>
+  </header>
 
-            <a href="index.html" class="logo">
-                TKM<span>.</span>
-                <small>PRINT & BRAND</small>
-            </a>
-
-            <nav class="navbar">
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About Us</a>
-                <a href="#services">Services</a>
-                <a href="#work">Our Work</a>
-                <a href="#contact">Contact</a>
-            </nav>
-
-            <a href="#contact" class="nav-button">
-                Get In Touch <span>↗</span>
-            </a>
-
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="badge">Midrand &amp; Gauteng Print Specialists</span>
+        <h1>High-Impact Printing &amp; Branding Built for Growing Businesses</h1>
+        <p>From corporate stationery and branded apparel to graduation certificates and event banners—we deliver crisp, reliable print solutions on time.</p>
+        <div class="hero-actions">
+          <a href="services.html" class="btn-primary">Explore Full Catalog</a>
+          <a href="https://wa.me/27847304448?text=Hi%20TKM%20Print%20%26%20Brand%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener" class="btn-whatsapp">Chat on WhatsApp</a>
         </div>
-    </header>
-
-
-<!-- HERO SECTION -->
-<main>
-
-    
-<section class="hero" id="home">
-
-    <!-- HERO BACKGROUND VIDEO -->
-    <video class="hero-video" autoplay muted loop playsinline>
-        <source src="images/tkm-hero-video.mp4" type="video/mp4">
-    </video>
-
-    <!-- DARK VIDEO OVERLAY -->
-    <div class="hero-overlay"></div>
-
-    <div class="container hero-content">
-
-
-            <div class="hero-text">
-
-                <span class="eyebrow">
-                    PRINTING • BRANDING • CREATIVITY
-                </span>
-
-                <h1>
-                    YOUR BRAND.<br>
-                    OUR <span>CREATIVITY.</span>
-                </h1>
-
-                <p>
-                    Bringing your ideas to life through quality
-                    printing, creative branding and promotional
-                    products that make your business stand out.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#services" class="btn btn-yellow">
-                        Explore Our Services ↗
-                    </a>
-
-                    <a href="#contact" class="btn btn-outline">
-                        Contact Us
-                    </a>
-
-                </div>
-
-                <div class="hero-location">
-                    <span class="location-dot"></span>
-                    Proudly based in Midrand, Gauteng
-                </div>
-
-            </div>
-
-        </div>
-
+      </div>
     </section>
 
-<!-- SERVICES SECTION -->
-<section class="services" id="services">
-    <div class="container">
-
-        <div class="section-heading">
-            <span class="eyebrow">WHAT WE DO</span>
-            <h2>OUR <span>SERVICES.</span></h2>
-            <p>
-                Creative printing and branding solutions designed
-                to make your business stand out.
-            </p>
+    <!-- Core Service Categories Overview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What We Print &amp; Brand</h2>
+          <p>Four specialized divisions covering everyday office needs, promotional merchandise, digital graphics, and major events.</p>
         </div>
 
-        <div class="services-grid">
+        <div class="card-grid four-col">
+          <article class="card">
+            <h3>Promotional Products</h3>
+            <p>Custom T-shirts, caps, mugs, lanyards, keyrings, branded pens, and corporate gifts.</p>
+            <a href="services.html#promotional" class="card-link">View Promotional Items &rarr;</a>
+          </article>
 
-            <article class="service-card">
-                <div class="service-number">01 / PRINT</div>
-                <h3>Digital Printing</h3>
-                <p>
-                    High-quality printing solutions for flyers,
-                    brochures, business cards, posters and more.
-                </p>
-                <a href="#contact">Enquire Now ↗</a>
-            </article>
+          <article class="card">
+            <h3>Corporate Stationery</h3>
+            <p>Business cards, letterheads, invoice books, presentation folders, stamps, and labels.</p>
+            <a href="services.html#stationery" class="card-link">View Stationery &rarr;</a>
+          </article>
 
-            <article class="service-card">
-                <div class="service-number">02 / BRAND</div>
-                <h3>Branding</h3>
-                <p>
-                    Professional branding, signage and vehicle
-                    branding to make your business stand out.
-                </p>
-                <a href="#contact">Enquire Now ↗</a>
-            </article>
+          <article class="card">
+            <h3>Social Media &amp; Marketing</h3>
+            <p>Flyers, brochures, posters, pull-up banners, gazebos, and custom digital promo graphics.</p>
+            <a href="services.html#marketing" class="card-link">View Marketing Print &rarr;</a>
+          </article>
 
-            <article class="service-card">
-                <div class="service-number">03 / PROMOTE</div>
-                <h3>Promotional Products</h3>
-                <p>
-                    Custom branded merchandise and promotional
-                    products that keep your brand memorable.
-                </p>
-                <a href="#contact">Enquire Now ↗</a>
-            </article>
-
-            <article class="service-card">
-                <div class="service-number">04 / MARKET</div>
-                <h3>Marketing Materials</h3>
-                <p>
-                    Creative marketing materials that help
-                    communicate your message and promote your business.
-                </p>
-                <a href="#contact">Enquire Now ↗</a>
-            </article>
-
+          <article class="card">
+            <h3>Events &amp; Graduations</h3>
+            <p>Graduation certificates, sashes, invitations, funeral &amp; wedding programs, and event tickets.</p>
+            <a href="services.html#events" class="card-link">View Event Printing &rarr;</a>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <!-- Who We Serve -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Who We Serve</h2>
+          <p>Tailored print packages designed around the daily demands of local organizations.</p>
+        </div>
+
+        <div class="card-grid three-col">
+          <article class="card">
+            <h3>Small Businesses &amp; Startups</h3>
+            <p>Complete launch packs including logo refinement, business cards, flyers, and branded staff shirts.</p>
+          </article>
+
+          <article class="card">
+            <h3>Schools, Colleges &amp; Creches</h3>
+            <p>Graduation certificates, printed sashes, student ID cards, prospectuses, and sports day banners.</p>
+          </article>
+
+          <article class="card">
+            <h3>Churches &amp; Ministries</h3>
+            <p>Conference banners, welcome packs, event programs, branded apparel, and outdoor signage.</p>
+          </article>
+
+          <article class="card">
+            <h3>Salons, Spas &amp; Barbershops</h3>
+            <p>Price lists, loyalty cards, appointment cards, window decals, and branded capes or aprons.</p>
+          </article>
+
+          <article class="card">
+            <h3>Event Planners &amp; Coordinators</h3>
+            <p>Custom invitations, seating charts, welcome boards, wristbands, and themed party favors.</p>
+          </article>
+
+          <article class="card">
+            <h3>Corporate &amp; Industrial Teams</h3>
+            <p>Safety signage, embroidered workwear, NCR invoice/delivery books, and fleet vehicle magnets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sample Work Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Recent Print &amp; Branding Work</h2>
+          <p>A look at recent custom runs completed for our Midrand and Gauteng clients.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="assets/work/work-1.jpg" alt="Custom branded corporate T-shirts" />
+            <figcaption>Custom Branded Apparel</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/work/work-2.jpg" alt="Pull-up banners and outdoor signage" />
+            <figcaption>Pull-Up Banners &amp; Signage</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/work/work-3.jpg" alt="Matte laminated business cards and stationery" />
+            <figcaption>Corporate Stationery Packs</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/work/work-4.jpg" alt="Printed graduation certificates and sashes" />
+            <figcaption>Graduation Certificates &amp; Sashes</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-content">
+        <h2>Ready to Start Your Next Print Order?</h2>
+        <p>Build an instant item list in our catalog or message our team directly on WhatsApp for fast pricing.</p>
+        <div class="hero-actions">
+          <a href="services.html" class="btn-primary">Build a Quote List</a>
+          <a href="contact.html" class="btn-secondary">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>TKM Print &amp; Brand</h3>
+        <p>Quality custom printing, corporate branding, and event stationery serving Midrand and surrounding Gauteng areas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services &amp; Catalog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="process.html">8-Step Process</a></li>
+          <li><a href="contact.html">Request a Quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Direct Contact</h4>
+        <ul>
+          <li>WhatsApp / Call: <a href="tel:+27847304448">084 730 4448</a></li>
+          <li>Alt Line 1: <a href="tel:+27682622268">068 262 2268</a></li>
+          <li>Alt Line 2: <a href="tel:+27815913125">081 591 3125</a></li>
+          <li>Location: Midrand, Gauteng</li>
+        </ul>
+      </div>
     </div>
-</section>
-
-
-      
-<!-- ABOUT SECTION -->
-<section class="about" id="about">
-    <div class="container about-content">
-
-        <div class="about-text">
-            <span class="eyebrow">GET TO KNOW US</span>
-
-            <h2>
-                CREATIVITY THAT
-                <span>BUILDS BRANDS.</span>
-            </h2>
-
-            <p>
-                At TKM Print & Brand, we believe every brand
-                has a story worth telling. We help businesses
-                bring their ideas to life through creative
-                printing, professional branding and quality
-                promotional products.
-            </p>
-
-            <p>
-                From everyday marketing materials to customised
-                branding solutions, our focus is on delivering
-                quality, creativity and service that helps your
-                business stand out.
-            </p>
-
-            <a href="#contact" class="btn btn-yellow">
-                Let's Work Together ↗
-            </a>
-        </div>
-
-        <div class="about-highlight">
-            <span>TKM.</span>
-            <h3>Your Brand.<br>Our Creativity.</h3>
-            <p>Printing • Branding • Promotional Products</p>
-        </div>
-
+    <div class="footer-bottom">
+      <p>&copy; 2026 TKM Print &amp; Brand. All rights reserved.</p>
     </div>
-</section>
+  </footer>
 
-
-
-        <!-- OUR WORK -->
-       
-<!-- OUR WORK SECTION -->
-
-<!-- OUR WORK SECTION -->
-<section class="work" id="work">
-    <div class="container">
-
-        <div class="section-heading">
-            <span class="eyebrow">OUR PORTFOLIO</span>
-            <h2>CREATIVITY IN <span>ACTION.</span></h2>
-            <p>A showcase of creative possibilities for your brand.</p>
-        </div>
-
-        <div class="work-grid">
-
-            <!-- BUSINESS BRANDING -->
-            <article class="work-card">
-                <div class="work-image">
-                    <img src="images/tkm-business-branding.png"
-                         alt="Business branding and stationery">
-                </div>
-
-                <div class="work-info">
-                    <h3>Business Branding</h3>
-                    <p>Professional branding that makes your business recognisable.</p>
-                </div>
-            </article>
-
-            <!-- PROMOTIONAL PRODUCTS -->
-            <article class="work-card">
-                <div class="work-image">
-                    <img src="images/tkm-promotional-products.png"
-                         alt="Custom promotional products">
-                </div>
-
-                <div class="work-info">
-                    <h3>Promotional Products</h3>
-                    <p>Customised products that help your brand make an impression.</p>
-                </div>
-            </article>
-
-            <!-- MARKETING MATERIALS -->
-            <article class="work-card">
-                <div class="work-image">
-                    <img src="images/tkm-marketing-materials.png"
-                         alt="Printed marketing materials">
-                </div>
-
-                <div class="work-info">
-                    <h3>Marketing Materials</h3>
-                    <p>Creative print materials to communicate your message.</p>
-                </div>
-            </article>
-
-        </div>
-    </div>
-</section>
-
-        <!-- CONTACT -->
-       
-<!-- CONTACT SECTION -->
-<section class="contact" id="contact">
-    <div class="container">
-
-        <div class="section-heading">
-            <span class="eyebrow">GET IN TOUCH</span>
-
-            <h2>
-                LET'S BRING YOUR
-                <span>IDEAS TO LIFE.</span>
-            </h2>
-
-            <p>
-                Have a project in mind? Get in touch with our team
-                and let's create something for your brand.
-            </p>
-        </div>
-
-        <div class="contact-grid">
-
-            <div class="contact-card">
-                <span class="contact-number">01</span>
-                <h3>Call Us</h3>
-                <p>Speak to our team directly.</p>
-
-                <a href="tel:0847304448">084 730 4448</a>
-                <a href="tel:0682622268">068 262 2268</a>
-                <a href="tel:0815913125">081 591 3125</a>
-            </div>
-
-            <div class="contact-card">
-                <span class="contact-number">02</span>
-                <h3>Our Location</h3>
-                <p>Find us in Gauteng.</p>
-
-                <strong>Midrand, Gauteng</strong>
-                <span>South Africa</span>
-            </div>
-
-            <div class="contact-card contact-card-dark">
-                <span class="contact-number">03</span>
-                <h3>Start a Project</h3>
-                <p>Let's discuss your printing, branding or promotional needs.</p>
-
-                <a href="tel:0847304448" class="btn btn-yellow">
-                    Contact TKM ↗
-                </a>
-            </div>
-
-        </div>
-
-    </div>
-</section>
-
-    </main>
-
-
-
-<!-- FOOTER -->
-<footer class="footer">
-    <div class="container">
-
-        <div class="footer-main">
-
-            <!-- BRAND -->
-            <div class="footer-brand">
-                <a href="#home" class="logo">
-                    TKM<span>.</span>
-                    <small>PRINT & BRAND</small>
-                </a>
-
-                <p>
-                    Your Brand. Our Creativity.
-                    Bringing ideas to life through printing,
-                    branding and promotional products.
-                </p>
-            </div>
-
-            <!-- QUICK LINKS -->
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-
-                <a href="#home">Home</a>
-                <a href="#about">About Us</a>
-                <a href="#services">Services</a>
-                <a href="#work">Our Work</a>
-                <a href="#contact">Contact</a>
-            </div>
-
-            <!-- CONTACT DETAILS -->
-            <div class="footer-contact">
-                <h3>Get In Touch</h3>
-
-                <a href="tel:0847304448">084 730 4448</a>
-                <a href="tel:0682622268">068 262 2268</a>
-                <a href="tel:0815913125">081 591 3125</a>
-
-                <p>Midrand, Gauteng<br>South Africa</p>
-            </div>
-
-        </div>
-
-        <!-- COPYRIGHT -->
-        <div class="footer-bottom">
-            <p>© 2026 TKM Print & Brand. All rights reserved.</p>
-            <p>Your Brand. Our Creativity.</p>
-        </div>
-
-    </div>
-</footer>
-   
-
-<!-- BACK TO TOP BUTTON -->
-<button id="backToTop" class="back-to-top" aria-label="Back to top">
-    ↑
-</button>
-    <script src="script.js"></script>
-
+  <script src="js/app.js"></script>
 </body>
 </html>
