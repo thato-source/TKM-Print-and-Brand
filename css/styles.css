@@ -192,12 +192,30 @@ a {
    3. Hero, Page Headers & Buttons
    ========================================= */
 .hero {
-  background:
-    linear-gradient(90deg, rgba(23, 23, 23, 0.94) 0%, rgba(34, 34, 34, 0.88) 100%);
+  background: var(--black);
   color: var(--white);
   padding: 6.5rem 0;
   position: relative;
   overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(23, 23, 23, 0.72);
+  z-index: -1;
+  pointer-events: none;
 }
 
 .hero-content {
