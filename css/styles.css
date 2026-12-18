@@ -90,12 +90,12 @@ a {
 }
 
 /* =========================================
-   2. Header & Navigation
+2. Header & Navigation
    ========================================= */
 .site-header {
-  background: rgba(253, 252, 249, 0.97);
+  background: rgba(15, 15, 15, 0.96);
   backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid #2b2b2b;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -116,7 +116,7 @@ a {
   font-family: var(--body-font);
   font-weight: 700;
   font-size: 1.25rem;
-  color: var(--black);
+  color: var(--white);
   letter-spacing: -0.03em;
 }
 
@@ -132,7 +132,7 @@ a {
 }
 
 .site-nav a:not(.btn-nav) {
-  color: var(--grey);
+  color: #b8b5ae;
   font-weight: 600;
   font-size: 0.85rem;
   letter-spacing: 0.03em;
@@ -152,7 +152,7 @@ a {
 
 .site-nav a:not(.btn-nav):hover,
 .site-nav a:not(.btn-nav).active {
-  color: var(--black);
+  color: var(--white);
 }
 
 .site-nav a:not(.btn-nav):hover::after,
@@ -163,7 +163,7 @@ a {
 .site-nav .btn-nav {
   border: 1px solid var(--gold);
   background: transparent;
-  color: var(--black);
+  color: var(--gold);
   padding: 0.7rem 1.25rem;
   font-size: 0.8rem;
   font-weight: 700;
@@ -173,16 +173,16 @@ a {
 
 .site-nav .btn-nav:hover,
 .site-nav .btn-nav.active {
-  background: var(--black);
-  border-color: var(--black);
-  color: var(--white);
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--black);
 }
 
 .nav-toggle {
   display: none;
-  background: var(--cream);
-  border: 1px solid var(--border);
-  color: var(--black);
+  background: #222222;
+  border: 1px solid #383838;
+  color: var(--white);
   padding: 0.5rem 0.8rem;
   font-size: 1.2rem;
   cursor: pointer;
@@ -1327,9 +1327,9 @@ button:focus-visible {
     top: 100%;
     left: 0;
     right: 0;
-    background: var(--white);
+    background: #0f0f0f;
     padding: 1.5rem 5%;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid #2b2b2b;
   }
 
   .site-nav.open {
